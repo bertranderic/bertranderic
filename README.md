@@ -21,4 +21,4 @@ Apprendre, créer, expérimenter et partager.
 - 🌐 **Portfolio & applications** : [cubedeterre.com](https://cubedeterre.com)
 - 🎮 **Jeux vidéo** : [itch.io](https://ebertrand.itch.io)
 - 🎨 **Art & photographie** : [ericbertrand.art](https://ericbertrand.art)
-- 🐘 **Mastodon** : [Maison Grise](https://maisongrise.social)
+- 🐘 **Mastodon** : [ X ](https://x.com/EricBertra91956))
